@@ -1,0 +1,51 @@
+﻿pandan_source,virac_reference,lora_output,sentence_chrF++,unchanged_from_source,error_category,notes
+Hahariun ko yan,Talangkason koan,Hahariun ko yan,9.7,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Mahangin dito saamo,Maparus uya samo,Mahangin din saamo,11.7,False,Untranslated Tokens (OOV),'Mahangin' not mapped to 'Maparus'; 'dito' became 'din' instead of 'uya'
+Tayun Nautod siki mo,Ngata naputol so bitis mo,Tayun Nautod siki mo,12.7,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Matugas yung bread,Matagas ang bread,Matugas so tinapay,12.8,False,Untranslated Tokens (OOV),'Matugas' left as-is (ref 'Matagas'); 'bread' replaced by 'tinapay' although ref keeps 'bread'
+Kurang yung pilak,Kulang yung imo,Kurang so pilak,13.0,False,Untranslated Tokens (OOV),'Kurang' left as-is (ref 'Kulang'); 'pilak' not mapped to 'imo'
+Ikan ako pugsa,Ugwa akong pigsa,Ikan ako pugsa,14.4,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Walang anuman,Daeng anupaman,Waray anuman,14.6,False,Other (lexical / orthographic),Wrong word 'Waray' produced for 'Walang' (ref 'Daeng'); hallucinated Waray-like form
+Pwerti ang hurnakan kaso dawha,Pwerte kihatan kasu duwa,Puli ang hurnakan kaso dawha,16.3,False,Untranslated Tokens (OOV),'hurnakan' and 'dawha' left as-is; 'Pwerti' replaced by unrelated 'Puli'
+Harus biristo nya Ang taho uya,Halos milidbid nya ang tawo,Harus biristo nya Ang taho uya,17.2,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Madyag na gabi,Marhay na banggi,Mayad na gabi,17.6,False,Other (lexical / orthographic),'Madyag' -> 'Mayad' (Central Bikol form) instead of Virac 'Marhay'; 'gabi' not mapped to 'banggi'
+Mariparo pag kahoy,Mag-asikaso pangahoy,Mariparo pag kahoy,17.7,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Takpuran mo maayos,Tambunan mo tultul,Takpulan mo maayos,18.1,False,Untranslated Tokens (OOV),'Takpuran' only respelled to 'Takpulan'; 'maayos' left as-is (ref 'tultul')
+Kuptan mong turtur,Kapatan mong malinas,Kuptan mo ang bulong,18.7,False,Other (lexical / orthographic),Output 'mo ang bulong' is an unrelated rewrite; ref 'Kapatan mong malinas'
+Kahuray magludab ning kahoy,Kaawat mag-laad kaso kahoy,Kahuray magludab nin kahoy,19.0,False,Untranslated Tokens (OOV),'Kahuray' and 'magludab' left as-is; only 'ning' -> 'nin' changed
+Mahar mopa ako,Mahal taka pa,Mahar mopa ako,19.3,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Kahawong mo yung bata,Kapandok mo yung aki,Kahawong mo so aki,19.4,False,Untranslated Tokens (OOV),'Kahawong' left as-is (ref 'Kapandok'); 'bata' -> 'aki' correct
+Namarpak yang labi mo,Gabarak-bak ang ngiwi mo,Namarpak kang labi mo,19.6,False,Untranslated Tokens (OOV),'Namarpak' and 'labi' left as-is; 'yang' -> 'kang' instead of 'ang'
+Gatarata ang dahon,Gapalatak-dag Ang dahun,Gatala ang dahon,20.2,False,Morphological / Prefix Errors,Verb stem/reduplication 'Gatarata' collapsed to 'Gatala' (ref 'Gapalatak-dag')
+Naninahan yu siki ko,Nalugadan so bitis ko,Naninahan so siki ko,20.8,False,Untranslated Tokens (OOV),"'Naninahan' and 'siki' not mapped (ref 'Nalugadan', 'bitis'); only 'yu' -> 'so'"
+Duduon mo,Saksakon mo,Duduon mo,21.0,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Ikan man linta,Pero may linta panaman,Ikan man linta,21.5,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Maluway magpanaw si Lolo,Maluway malakaw SI lolo,Maluya magpanaw si lolo,22.0,False,Untranslated Tokens (OOV),'magpanaw' left as-is (ref 'malakaw'); 'Maluway' wrongly changed to 'Maluya'
+Kuminagsing ako sa school,Nagkurahaw Ako Sa eskwelahan,Kuminagsing ako sa eskwela,22.9,False,Morphological / Prefix Errors,Infixed verb 'Kuminagsing' not converted to ref 'Nagkurahaw' (nag- form); 'school' -> 'eskwela' truncated
+Mahapdos ang mata ko,Makulog ang malsok ko,Mahapdos ang mata ko,24.2,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Magator yong kuspad ko,Magatol so Kuto,Magator yong kuspad ko,24.8,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Sugna kabago Hanggang gabi,Poon kasu-bago hanggang banggi,Sugna kabago Hanggang gabi,25.2,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Magbangon kana jan,Magbuhat kana Jan,Magbangon kana jan,25.2,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Sino nag sapak saimo,Sisay ang nag dapang sa inyo,Sisay nag sapak saimo,25.9,False,Untranslated Tokens (OOV),"'sapak' and 'saimo' left as-is (ref 'dapang', 'sa inyo'); particle 'ang' dropped"
+May kahawong kadaw nakita ko,May kapandok ka daw nahiling ko,May kahawong kadaw akong nakita,26.0,False,Word Order / Syntactic Discrepancies,'nakita ko' reordered to 'akong nakita'; ref keeps 'nahiling ko'; 'kahawong' not mapped
+Suruntukan ngani kita,Burugtian kita,Suruntukan ngani kita,26.1,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Bituka ko ga harabahab na,Tulak kong gahaladahab na,Bituka ko ga harabahab na,26.8,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Pinakro na saging,Pinakro na batag,Pinaklo na saging,27.2,False,Other (lexical / orthographic),Correct word 'Pinakro' altered to 'Pinaklo'; 'saging' not mapped to 'batag'
+Kahinuray mo mag abot,Kainawat mo mag-abot,Kahinuray mo mag abot,27.6,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Mai mag para-pauran,Dae mag pala-padugnas,Dai mag para-paulan,27.7,False,Morphological / Prefix Errors,Reduplicated 'para-pauran' only respelled (ref 'pala-padugnas'); negator 'Mai' -> 'Dai' (ref 'Dae')
+Nagmata na ako murat ang mata,Nagemata Akong burarat Ang mata,Nagmata na ako murat ang mata,27.7,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Mai pa kanon,Dae pa kaunon,Dai pa kanon,28.1,False,Morphological / Prefix Errors,Verb form 'kanon' not changed to 'kaunon'; 'Mai' -> 'Dai' (ref 'Dae')
+Nauyag ang gasera ka gabi,Napundo an gasera kaso-banggi,Nauyag Ang gasera ka gabi,28.2,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Tibangan man pagbuhat,Bulad mag buhat,Tibangan man ang pagbuhat,29.1,False,Morphological / Prefix Errors,Nominalised 'pagbuhat' vs ref 'mag buhat'; extra 'ang' inserted; 'Tibangan' left as-is
+Inabunaran ko parcel mo,Inabunaran ko parcel mo,Inalinisan ko so parsel mo,29.2,False,Other (lexical / orthographic),"Over-translation: reference equals source, but model changed it to 'Inalinisan ... so parsel'"
+Mai nakong kwarta,Dae na Akong imo,Dae nakong kwarta,29.3,False,Other (lexical / orthographic),Spacing/orthography ('nakong' vs 'na Akong'); ref uses 'imo' for 'kwarta'
+Madali kami nin urang,Manguha kami ning buyod,Madali kami nin urang,29.5,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Maski lamang sana kadagi,Maski diit sana baga,Maski lamang sana kadagi,29.5,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Yung tapog man,Ong tap-og man,So tapog man,29.6,False,Other (lexical / orthographic),Orthographic variant: 'Yung' -> 'So' (ref 'Ong'); 'tapog' vs 'tap-og'
+Punitihon kita,Bugtian kita,Punitihon kita,29.7,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Ako ang iinuton buraan,Ako Ang iinuton pag apuda,Ako so iinuton buraan,29.8,False,Untranslated Tokens (OOV),'buraan' left as-is (ref 'pag apuda'); 'ang' -> 'so' while ref keeps 'Ang'
+Makusog magbaros ang lawod,Makusog Ang parus sa dagat,Makusog magbaros Ang lawod,30.6,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Madyag nag-ani si Papa,Mayad ta nag ani SI papa,Mayad nag-ani si papa,30.7,False,Word Order / Syntactic Discrepancies,Particle 'ta' omitted (ref 'Mayad ta nag ani'); 'nag-ani' hyphenation differs
+Mahawan kita sa pagduronan,Mabasabas kita sa agihan,Mahawan kita sa pagduronan,31.5,True,Untranslated Tokens (OOV),Model copied the source sentence unchanged (no Virac mapping learned for these words)
+Napagar ako nin daragan,Nangalo ako ning dalagan,Napagal ako nin daragan,32.0,False,Untranslated Tokens (OOV),'Napagar' only respelled 'Napagal' (ref 'Nangalo'); 'daragan' not mapped to 'dalagan'
+Ubuson tana muna gabos,Uboson tana Muna logud gabus,Ubuson tana muna gabos,32.1,True,Other (lexical / orthographic),"Output unchanged, but ref differs only by spelling ('Ubuson/Uboson', 'gabos/gabus') plus extra 'logud'"

@@ -1,0 +1,4 @@
+model,BLEU,chrF++,TER,avg_latency_ms
+Copy source (sanity),23.42,51.01,50.77,
+Zero-shot NLLB-200,1.16,20.96,112.44,628.4
+Fine-tuned LoRA,27.5,55.32,46.76,826.2

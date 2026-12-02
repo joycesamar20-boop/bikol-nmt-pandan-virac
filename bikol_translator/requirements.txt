@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+torch>=2.1
+transformers>=4.50
+peft>=0.15.0
+sentencepiece
+requests
